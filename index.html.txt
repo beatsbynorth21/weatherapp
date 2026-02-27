@@ -1,0 +1,19 @@
+<div class="app">
+  <h2>Weather App</h2>
+  <input type="text" id="city" placeholder="Enter city">
+  <button id="searchBtn">Search</button>
+
+  <!-- Canvas for animations -->
+  <canvas id="weatherCanvas"></canvas>
+
+  <!-- Weather info card -->
+  <div class="weather-card" id="weatherCard">
+    <div id="weatherIcon" class="icon"></div>
+    <div class="info">
+      <h3 id="cityName"></h3>
+      <p id="temperature"></p>
+      <p id="description"></p>
+      <p id="wind"></p>
+    </div>
+  </div>
+</div>
